@@ -1,10 +1,10 @@
 #To-do list app using python
 tasks=[]
 
-def addTask():
+def addTask(): # Function to add task
     task=input("Enter task to be added: ")
     tasks.append(task)
-def deleteTask():
+def deleteTask(): # Function to delete task
     listTask()
     try:
         taskd=int(input("Enter # of task to be deleted: "))
@@ -15,14 +15,14 @@ def deleteTask():
             print("Invalid task number")
     except:
         print("Invalid choice")
-def listTask():
+def listTask(): # Display the tasks given
     if not tasks:
         print("List is empty.")
     else:
         for index, task in enumerate(tasks):
             print(f"#{index+1}. {task}")
 
-if __name__=="__main__":
+if __name__=="__main__": # Executes if run as a script, and not run as a module.
     print("Welcome to the to-do-list application:")
     while(True):
         print("\nOptions: ")
